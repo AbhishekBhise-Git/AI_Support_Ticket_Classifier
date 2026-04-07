@@ -236,6 +236,3 @@ OPEN  ──▶  IN_PROGRESS  ──▶  RESOLVED
 
 ---
 
-## 📄 License
-
-MIT License. Feel free to use, modify, and distribute.
